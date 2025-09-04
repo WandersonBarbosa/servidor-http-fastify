@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: edb_container
+    environment:
+      POSTGRES_USER: ebd
+      POSTGRES_PASSWORD: ebd
+      POSTGRES_DB: Ebd_database
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
